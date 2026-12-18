@@ -10,8 +10,24 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+```
+t = ('a', 'n', 5, 8, 10)
+
+if 'n' in t:
+    print("'n' is present")
+else:
+    print("'n' is not present")
+
+if 8 in t:
+    print("8 is present")
+else:
+    print("8 is not present")
+
+```
 
 ## Output
+<img width="187" height="42" alt="Screenshot 2026-12-18 215925" src="https://github.com/user-attachments/assets/f6a354b5-16ec-4fda-bb48-b9339e5c052c" />
+
 
 ## Result
+Thus, the Python program was executed successfully, and the expected output was obtained.

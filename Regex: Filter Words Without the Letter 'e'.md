@@ -16,17 +16,24 @@ To write a Python program that filters out and returns all elements from a list 
 ## 🧾 Program
 
 ```
+
 import re
 
-l = input("Enter list elements: ").split()
+n = int(input("Enter number of elements: "))
+words = []
 
-result = [i for i in l if not re.search('e', i)]
+for i in range(n):
+    word = input("Enter element: ")
+    words.append(word)
+
+result = [w for w in words if not re.search('e', w)]
 
 print("Filtered list:", result)
 
+
 ```
 ## Output
-<img width="297" height="52" alt="image" src="https://github.com/user-attachments/assets/6b5839d5-a648-4b0d-8d5e-079c260cfe40" />
+<img width="412" height="176" alt="image" src="https://github.com/user-attachments/assets/815984e3-dee4-4e82-b3f6-d6f85f9244cd" />
 
 
 ## Result

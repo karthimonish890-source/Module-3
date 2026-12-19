@@ -11,23 +11,17 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 
 ## 🧾 Program
 ```
-t = ('a', 'n', 5, 8, 10)
 
-if 'n' in t:
-    print("'n' is present")
-else:
-    print("'n' is not present")
+t = ('a', 'b', 'n', 5, 8, 10)
 
-if 8 in t:
-    print("8 is present")
-else:
-    print("8 is not present")
+print("'n' exists:", 'n' in t)
+print("8 exists:", 8 in t)
+
 
 ```
 
 ## Output
-<img width="187" height="42" alt="Screenshot 2026-12-18 215925" src="https://github.com/user-attachments/assets/f6a354b5-16ec-4fda-bb48-b9339e5c052c" />
-
+<img width="181" height="50" alt="Screenshot 2026-12-19 104526" src="https://github.com/user-attachments/assets/86b41c5d-51f3-45ef-b769-3d5e090dbc21" />
 
 ## Result
 Thus, the Python program was executed successfully, and the expected output was obtained.
